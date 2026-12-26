@@ -23,7 +23,7 @@
 
 ### Спринт 2: Java Core под капотом
 - [x] 2.1 Enum (Реализация интерфейса и полиморфизм) -> [Код + Вывод + Anki]
-- [ ] 2.2 Reflection API (Чтение/запись private полей) -> [Код + Вывод + Anki]
+- [x] 2.2 Reflection API (Чтение/запись private полей) -> [Код + Вывод + Anki]
 - [ ] 2.3 Generics Type Erasure (Положить Integer в List<String>) -> [Код + Вывод + Anki]
 - [ ] 2.4 Checked vs Unchecked Exceptions -> [Код + Вывод + Anki]
 
